@@ -1319,9 +1319,9 @@ footer .socials a:hover {
         padding: 14px;
     }
 
-    .nav-btn {
-        display: none;
-    }
+    /* .nav-btn {
+        display: inline-flex;
+    } */
 
     .menu-btn {
         display: block;
@@ -1379,4 +1379,131 @@ footer .socials a:hover {
 .project-buttons .disabled {
     opacity: 0.55;
     cursor: not-allowed;
+}
+
+/* Mobile fixes */
+
+@media (max-width: 760px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        width: 92%;
+        left: 4%;
+        right: 4%;
+        transform: none;
+        padding: 0 22px;
+    }
+
+    .navbar nav {
+        top: 92px;
+        left: 4%;
+        right: 4%;
+    }
+
+    .navbar nav.open {
+        display: flex;
+    }
+
+    .nav-btn {
+        display: inline-flex;
+        padding: 10px 14px;
+        font-size: 0.85rem;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero,
+    .section {
+        width: 92%;
+        padding: 90px 0;
+    }
+
+    .project-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline div {
+        margin-bottom: 28px;
+    }
+
+    .timeline p {
+        font-size: 1rem;
+        line-height: 1.5;
+        word-break: normal;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Final mobile fixes */
+
+@media (max-width: 760px) {
+
+    /* Navbar layout */
+    .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 0 20px;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    .nav-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        margin-right: 18px;
+        padding: 10px 15px;
+        font-size: 0.82rem;
+    }
+
+    .menu-btn {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    /* Make all sections and projects visible on mobile */
+    .reveal,
+    .reveal.active {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    #projects,
+    .project-grid,
+    .project-card {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .project-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100%;
+        gap: 22px;
+    }
+
+    .project-card {
+        display: block !important;
+        width: 100%;
+        min-width: 0;
+    }
 }
