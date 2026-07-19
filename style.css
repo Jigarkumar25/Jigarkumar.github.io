@@ -612,6 +612,21 @@ body::before {
     font-weight: 600;
 }
 
+@media (max-width: 650px) {
+    .cert {
+        min-height: auto;
+    }
+
+    .cert h3,
+    .cert p {
+        min-height: auto;
+    }
+
+    .cert-tags {
+        margin-top: 20px;
+    }
+}
+
 /* Filters */
 
 .filters {
